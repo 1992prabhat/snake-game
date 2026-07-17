@@ -63,9 +63,7 @@ class Snake:
 	#Detect collision with tail
 	#If head collide with any segment in the tail it collide with tail
 	def collision_with_tail(self):
-		for segment in self.segments:
-			if self.head == segment:
-				return False
+		for segment in self.segments[1:]:
 			if self.head.distance(segment) < 10:
 				return True
 			else:
